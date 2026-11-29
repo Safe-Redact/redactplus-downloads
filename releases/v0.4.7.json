@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "version": "0.4.7",
+  "numericVersion": "0.4.7.65535",
+  "baseVersion": "0.4.7",
+  "commit": "243a531d6a93787e0625e1f8fe38242fdcfca27b",
+  "height": 215,
+  "channel": "stable",
+  "dirty": false,
+  "informationalVersion": "0.4.7+g243a531d6a93787e0625e1f8fe38242fdcfca27b",
+  "tag": "v0.4.7",
+  "releasedOn": "2026-11-29",
+  "notes": [
+    "- Mailbox import (PST): every email is listed as soon as the file opens; Select all / Unselect all; one combined PDF is the default.",
+    "- The audio player follows the light and dark theme.",
+    "- The media tools are part of the installer: setup no longer downloads them, and Settings > Repair still replaces a broken copy.",
+    "- Audio region reasons and media tools install fixes."
+  ],
+  "artifacts": [
+    {
+      "edition": "lite",
+      "fileName": "RedactPlus-Setup.exe",
+      "sizeBytes": 371190634,
+      "sha256": "d097600ec644c697eb7b31a452e5fb666b3103a849fc226068fc96830996280d",
+      "sourceFileName": "RedactPlus-Setup-0.4.7.exe",
+      "downloadUrl": "https://github.com/Safe-Redact/redactplus-downloads/releases/download/v0.4.7/RedactPlus-Setup.exe"
+    }
+  ],
+  "sourceRepository": "Safe-Redact/redact",
+  "downloadsRepository": "Safe-Redact/redactplus-downloads"
+}
