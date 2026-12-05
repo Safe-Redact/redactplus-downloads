@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "version": "0.4.9",
+  "numericVersion": "0.4.9.65535",
+  "baseVersion": "0.4.9",
+  "commit": "5a224cfd8d02c632830a57c1ce9d9dc41eb038e2",
+  "height": 196,
+  "channel": "stable",
+  "dirty": false,
+  "informationalVersion": "0.4.9+g5a224cfd8d02c632830a57c1ce9d9dc41eb038e2",
+  "tag": "v0.4.9",
+  "releasedOn": "2026-12-05",
+  "notes": [
+    "- Signing in uses the new licence server address, api.redactplus.io; the old saferedact.io address has expired.",
+    "- \"Sign in with your organization (browser)\" appears only when your organisation signs in through the browser, and the window says plainly when the licence server cannot be reached.",
+    "- The Pattern panel and faster OCR: scanned pages are read in parallel (about 2.5x faster on an 8-core computer).",
+    "- The installer no longer contains the PDF engine key; each computer receives it with its licence."
+  ],
+  "artifacts": [
+    {
+      "edition": "lite",
+      "fileName": "RedactPlus-Setup.exe",
+      "sizeBytes": 371234116,
+      "sha256": "de35ef723250e68d73a2256e4797080b7e98c0b87372fcc5e235eeba6fac47d9",
+      "sourceFileName": "RedactPlus-Setup-0.4.9.exe",
+      "downloadUrl": "https://github.com/Safe-Redact/redactplus-downloads/releases/download/v0.4.9/RedactPlus-Setup.exe"
+    }
+  ],
+  "sourceRepository": "Safe-Redact/redact",
+  "downloadsRepository": "Safe-Redact/redactplus-downloads"
+}
