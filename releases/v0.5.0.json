@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "version": "0.5.0",
+  "numericVersion": "0.5.0.65535",
+  "baseVersion": "0.5.0",
+  "commit": "a4891d98ac2f5cef0113a61210d706e24bddd34d",
+  "height": 198,
+  "channel": "stable",
+  "dirty": false,
+  "informationalVersion": "0.5.0+ga4891d98ac2f5cef0113a61210d706e24bddd34d",
+  "tag": "v0.5.0",
+  "releasedOn": "2026-12-12",
+  "notes": [
+    "- Recordings get reports: a Redaction Report, a Standard Report and an Exemption Log, saved in the Workspace.",
+    "- Preview playback matches the exported file, and the playhead and word highlight follow what you hear.",
+    "- Long recordings open with progress, cancel and retry, and use far less memory.",
+    "- The transcript follows playback, with a \"Back to current\" button when you scroll away.",
+    "- Exported audio keeps its correct length after muted ranges; MP3 files show the right duration.",
+    "- The editor fits a 1280\u00d7720 window."
+  ],
+  "artifacts": [
+    {
+      "edition": "lite",
+      "fileName": "RedactPlus-Setup.exe",
+      "sizeBytes": 371269611,
+      "sha256": "0178a9a0428e29a4e4728bb0fd7410155b4f8761973f0322fba4ed86510a9a02",
+      "sourceFileName": "RedactPlus-Setup-0.5.0.exe",
+      "downloadUrl": "https://github.com/Safe-Redact/redactplus-downloads/releases/download/v0.5.0/RedactPlus-Setup.exe"
+    }
+  ],
+  "sourceRepository": "Safe-Redact/redact",
+  "downloadsRepository": "Safe-Redact/redactplus-downloads"
+}
